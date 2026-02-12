@@ -77,3 +77,20 @@ TESTCASE=FillAndDrainTest make
 cd tb
 SIM=verilator make
 ```
+
+### Waveform generation
+
+```bash
+# Generate FST waveform (default, compact)
+cd tb
+make WAVE=1
+
+# Generate VCD waveform
+make WAVE=1 WAVE_FMT=vcd
+
+# Dump full signal hierarchy (all submodules)
+make WAVE=1 WAVE_DEPTH=0
+
+# View with GTKWave
+gtkwave sim_build/async_fifo.fst
+```
