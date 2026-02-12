@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+*.egg-info/
+sim_build/
+results.xml
+.claude/
